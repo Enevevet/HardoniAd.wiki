@@ -1,4 +1,4 @@
-# Image
+# ![grand_logo.png](https://github.com/Enevevet/HardoniAd/blob/master/ressources/logo_bot.png)
 
 ## Bienvenue sur le Wiki HardoniAd !
 
