@@ -16,6 +16,6 @@ Si vous faites `=help others`, le bot enverra cette fois-ci toutes les commandes
 
 //png others help
 
-Mais si vous souhaitez obtenir les informations sur une commande, il vous suffira de faire `=help <leNomDeLeCommande>` comme par exemple `=help purge` ou encore `=help ==¥°¥` (les alias fonctionnent oui !)
+Mais si vous souhaitez obtenir les informations sur une commande, il vous suffira de faire `=help <leNomDeLeCommande>` comme par exemple `=help purge` ou encore `=help delete` (les alias fonctionnent oui !)
 
 //Png 
