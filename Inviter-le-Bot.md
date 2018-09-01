@@ -2,4 +2,4 @@ Pour inviter HardoniAd sur votre beau serveur, rien de plus simple ! Cliquez suf
 
 __NB :__ Il est important de donner la permission `ADMINISTRATOR` au bot sans quoi certaines fonctionnalités pourraient être corrompues.
 
-//Image GIF
+![invitation_bot.png](https://github.com/Enevevet/HardoniAd/blob/master/ressources/invite_bot.png)
